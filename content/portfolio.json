@@ -22,10 +22,10 @@
       "description": "Complete suite of supply chain services",
       "status": "completed",
       "logo": {
-        "src": "/images/logos/portfolio-spinnaker-completed.png",
+        "src": "/images/logos/strip-spinnaker.png",
         "alt": "Spinnaker SCA logo"
       },
-      "ribbonInLogo": true,
+      "ribbonInLogo": false,
       "newsSource": null
     },
     {
@@ -49,10 +49,10 @@
       "description": "Full-service network security provider",
       "status": "completed",
       "logo": {
-        "src": "/images/logos/portfolio-set-solutions-completed.webp",
+        "src": "/images/logos/strip-set-solutions.png",
         "alt": "Set Solutions logo"
       },
-      "ribbonInLogo": true,
+      "ribbonInLogo": false,
       "newsSource": null
     },
     {
@@ -67,7 +67,7 @@
       },
       "note": "Macrosoft, Inc. rebranded as Innovatix Technology Partners (Drive: 'Innovatix Technology Partners Press Release August 20.docx', dateline Bedminster, NJ; site innovatixinc.com). Live card said Parsippany, NJ and linked macrosoftinc.com.",
       "ribbonInLogo": false,
-      "newsSource": "macrosoft"
+      "newsSource": "innovatix"
     },
     {
       "name": "OMCO SUMO",
@@ -76,10 +76,10 @@
       "description": "Manufacturer and global OEM supplier",
       "status": "completed",
       "logo": {
-        "src": "/images/logos/portfolio-omco-sumo-completed.png",
+        "src": "/images/logos/strip-omco-sumo.png",
         "alt": "OMCO SUMO logo"
       },
-      "ribbonInLogo": true,
+      "ribbonInLogo": false,
       "newsSource": null
     }
   ]

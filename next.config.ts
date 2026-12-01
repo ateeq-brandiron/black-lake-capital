@@ -33,8 +33,8 @@ const nextConfig: NextConfig = {
       news("/a5-corp-posts"),
       news("/a5-2"),
       news("/trapp-posts", "trapp"),
-      news("/macrosoft-post", "macrosoft"),
-      news("/macrosoft-2", "macrosoft"),
+      news("/macrosoft-post", "innovatix"),
+      news("/macrosoft-2", "innovatix"),
       news("/spinnaker-posts"),
       news("/spinnakersca"),
       news("/ocmo-sumo-posts"),
@@ -53,6 +53,8 @@ const nextConfig: NextConfig = {
       news("/page/:n"),
       news("/feed"),
       { source: "/wp-content/uploads/2025/10/:file(UPDATED-2025-.*\\.pdf)", destination: "/downloads/:file", permanent: true },
+      // Innovatix was Macrosoft: its news page moved
+      { source: "/newspage/macrosoft", destination: "/newspage/innovatix/", permanent: true },
       // The company feeds and posts of completed investments
       ...[...hiddenSources].map((id) => ({ source: `/newspage/${id}`, destination: "/newspage/", permanent: false })),
       ...hiddenPostRedirects,
