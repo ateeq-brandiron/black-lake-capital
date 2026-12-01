@@ -68,8 +68,8 @@
       },
       {
         "stat": "cashOnCash",
-        "label": "Cash-on-cash returns",
-        "body": "Realized equity returns on a consolidated basis"
+        "label": "Cash-on-cash realized equity returns",
+        "body": "Over 10x on a consolidated basis"
       },
       {
         "stat": "secondBite",
