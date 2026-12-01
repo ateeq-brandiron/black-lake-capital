@@ -18,7 +18,10 @@ const easeOut = (t: number) => 1 - Math.pow(1 - t, 3);
  * The server renders the final value (no JS, crawlers, reduced motion all see the real number);
  * an invisible copy of the final value reserves the width so nothing shifts while it counts.
  */
-export function CountUp({ value }: { value: string }) {
+export function CountUp({ value: full }: { value: string }) {
+  // A leading word ("Over 10x") is shown smaller in front of the number, so the stat stays on one line.
+  const word = full.match(/^([A-Za-z]+)\s+(?=\S)/);
+  const value = word ? full.slice(word[0].length) : full;
   const ref = useRef<HTMLSpanElement>(null);
   const [shown, setShown] = useState(value);
 
@@ -56,7 +59,7 @@ export function CountUp({ value }: { value: string }) {
     };
   }, [value]);
 
-  return (
+  const number = (
     <span ref={ref} className="relative inline-block tabular-nums">
       <span className="invisible" aria-hidden="true">
         {value}
@@ -64,7 +67,16 @@ export function CountUp({ value }: { value: string }) {
       <span className="absolute inset-0 text-center" aria-hidden="true">
         {shown}
       </span>
-      <span className="sr-only">{value}</span>
+      <span className="sr-only">{full}</span>
+    </span>
+  );
+  if (!word) return number;
+  return (
+    <span className="whitespace-nowrap">
+      <span className="mr-[0.25em] font-sans text-[max(0.4em,1.125rem)] font-semibold tracking-[0.12em] uppercase" aria-hidden="true">
+        {word[1]}
+      </span>
+      {number}
     </span>
   );
 }
