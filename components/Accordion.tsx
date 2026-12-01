@@ -14,7 +14,7 @@ export function Accordion({ items }: { items: Item[] }) {
                   +
                 </span>
               </summary>
-              <p className="max-w-[72ch] px-5 pb-6">{item.body}</p>
+              <p className="px-5 pb-6">{item.body}</p>
             </details>
           ) : (
             <p className="flex min-h-16 items-center px-5 py-4 text-[clamp(1.125rem,1rem+0.4vw,1.375rem)] leading-snug font-medium text-body">{item.title}</p>
