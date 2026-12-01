@@ -14,7 +14,7 @@ export default function CriteriaPage() {
   const { hero, intro, criteria, faq } = content;
   return (
     <>
-      <PageHero title={hero.title} subtitle={hero.subtitle} image={hero.image} subtitleWeight="bold-sm">
+      <PageHero title={hero.title} subtitle={hero.subtitle} image={hero.image} subtitleWeight="bold-sm" subtitlePosition="above" markPosition="below">
         <CtaButton variant="light" className="mt-2" />
       </PageHero>
 

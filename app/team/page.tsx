@@ -14,7 +14,7 @@ export default function TeamPage() {
   const { hero } = content;
   return (
     <>
-      <PageHero title={hero.title} image={hero.image} size="compact">
+      <PageHero title={hero.title} image={hero.image} size="compact" markPosition="below">
         <CtaButton variant="light" className="mt-2" />
       </PageHero>
 

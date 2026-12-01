@@ -15,7 +15,7 @@ export default function InvestmentsPage() {
   const stories = getStories();
   return (
     <>
-      <PageHero title={hero.title} subtitle={hero.subtitle} image={hero.image} subtitleWeight="bold">
+      <PageHero title={hero.title} subtitle={hero.subtitle} image={hero.image} subtitleWeight="bold" subtitlePosition="above" markPosition="below">
         <CtaButton variant="light" className="mt-2" />
       </PageHero>
 
