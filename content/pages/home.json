@@ -69,11 +69,11 @@
       {
         "stat": "cashOnCash",
         "label": "Cash-on-cash returns",
-        "body": "Realized returns on equity invested"
+        "body": "Realized equity returns on a consolidated basis"
       },
       {
         "stat": "secondBite",
-        "label": "In second-bite value for founders",
+        "label": "Distributed to founders in second-bite events",
         "detail": "Over {secondTransactionMultiple} more cash in the second transaction than the first."
       },
       {

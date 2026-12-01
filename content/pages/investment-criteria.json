@@ -18,11 +18,11 @@
   "introConfirmed": true,
   "criteria": {
     "confirmed": true,
-    "note": "Figures approved at the 25 Aug 2026 BrandStorm meeting ($10M+ revenue, around $2M+ EBITDA), confirmed in Katrina's answers doc 27 Oct 2026. The $1.5M EBITDA floor is internal (outbound qualification) and is not published.",
+    "note": "Client update 1 Dec 2026: $8M+ revenue and $2M+ EBITDA, majority and substantial minority equity recapitalizations (was $10M+ / around $2M+). The $1.5M EBITDA floor is internal (outbound qualification) and is not published.",
     "items": [
       {
         "title": "Profitable, Established Businesses",
-        "body": "Cash-flow-positive companies in the US and Canada, typically with $10M+ in revenue and around $2M+ in operating profit (EBITDA)."
+        "body": "Cash-flow-positive companies in the US and Canada with $8M+ revenue and $2M+ EBITDA. We invest through majority and substantial minority equity recapitalizations."
       },
       {
         "title": "Benefits from Utilizing Technology",
@@ -60,7 +60,7 @@
       },
       {
         "title": "What is the “second bite of the apple”?",
-        "body": "When founders partner with Black Lake, they sell a portion of their business while retaining meaningful ownership. That retained ownership creates the potential for a “second bite of the apple” when the business is sold again or completes a subsequent transaction. Across Black Lake’s last three subsequent transactions, founders received {secondBite} in value from that second transaction, and over {secondTransactionMultiple} more cash on average than in the initial sale."
+        "body": "When founders partner with Black Lake, they sell a portion of their business while retaining meaningful ownership. That retained ownership creates the potential for a “second bite of the apple” when the business is sold again or completes a subsequent transaction. Over $65M has been distributed to founders in second-bite events, and across Black Lake’s last three subsequent transactions, founders received over {secondTransactionMultiple} more cash on average than in the initial sale."
       },
       {
         "title": "Will you bring in your own playbook?",
