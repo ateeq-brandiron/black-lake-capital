@@ -32,10 +32,10 @@ export default function ValuesPage() {
         </div>
         <div className="container-wide mt-(--spacing-section)">
           <h2 className="type-display text-center text-balance">{valuePoints.title}</h2>
-          <ul className="mt-14 grid gap-12 md:grid-cols-3">
+          <ul className={`mt-14 grid gap-12 ${valuePoints.items.length === 2 ? "mx-auto max-w-5xl md:grid-cols-2" : "md:grid-cols-3"}`}>
             {valuePoints.items.map((item) => (
               <li key={item.title} className="border-t-4 border-blue pt-6">
-                <h3 className="text-2xl leading-tight font-bold text-column sm:min-h-[2lh]">{item.title}</h3>
+                <h3 className={`text-2xl leading-tight font-bold text-column ${valuePoints.items.length === 2 ? "" : "sm:min-h-[2lh]"}`}>{item.title}</h3>
                 <p className="mt-6 text-[0.9375rem] leading-[1.8] text-black">{item.body}</p>
               </li>
             ))}

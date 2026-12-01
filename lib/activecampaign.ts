@@ -16,7 +16,7 @@ const yesNo = (v: string) => (v === "yes" ? "Yes" : v === "no" ? "No" : "");
 // The ActiveCampaign form has no revenue or EBITDA fields yet, so the estimates lead the Description field.
 // Once custom fields exist there, map them in FIELDS instead.
 const withFinancials = (i: Inquiry) =>
-  [i.revenue && `Estimated 2026 revenue: ${i.revenue}`, i.ebitda && `Estimated 2026 EBITDA: ${i.ebitda}`, i.description].filter(Boolean).join("\n");
+  [i.revenue && `Estimated current-year revenue: ${i.revenue}`, i.ebitda && `Estimated current-year EBITDA: ${i.ebitda}`, i.description].filter(Boolean).join("\n");
 
 export async function submitActiveCampaignForm(inquiry: Inquiry): Promise<void> {
   const params = new URLSearchParams({ ...FORM, fullname: inquiry.name, email: inquiry.email, phone: inquiry.phone });
