@@ -1,4 +1,5 @@
 import { ContactForm } from "@/components/ContactForm";
+import { turnstileSiteKey } from "@/lib/turnstile";
 import { CtaBand } from "@/components/CtaBand";
 import { CtaButton } from "@/components/CtaButton";
 import { Differentiators } from "@/components/Differentiators";
@@ -25,7 +26,7 @@ export default function InvestorsPage() {
             <h1 className="text-[clamp(1.75rem,1.4rem+1.2vw,2rem)] leading-tight font-bold [text-shadow:0_2px_8px_rgb(0_0_0/0.5)]">{hero.title}</h1>
             <p className="mt-4 text-lg leading-[1.78] font-bold [text-shadow:0_2px_8px_rgb(0_0_0/0.5)]">{hero.subtitle}</p>
           </div>
-          <ContactForm labels={form} />
+          <ContactForm labels={form} turnstileSiteKey={turnstileSiteKey} />
         </div>
       </section>
 

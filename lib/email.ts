@@ -1,4 +1,4 @@
-import { submitActiveCampaignForm } from "@/lib/activecampaign";
+import { activeCampaignApiConfigured, submitActiveCampaignApi, submitActiveCampaignForm } from "@/lib/activecampaign";
 import type { Inquiry } from "@/lib/inquiry";
 
 /**
@@ -14,7 +14,8 @@ export async function sendInquiry(inquiry: Inquiry): Promise<boolean> {
 
   if (provider === "activecampaign") {
     try {
-      await submitActiveCampaignForm(inquiry);
+      // The private API is used when its keys are set; otherwise the public form 2 endpoint.
+      await (activeCampaignApiConfigured() ? submitActiveCampaignApi(inquiry) : submitActiveCampaignForm(inquiry));
       return true;
     } catch (error) {
       // The inquiry is logged so it can be recovered from the Vercel logs.

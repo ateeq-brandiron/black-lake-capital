@@ -33,3 +33,37 @@ export async function submitActiveCampaignForm(inquiry: Inquiry): Promise<void> 
     throw new Error(`form responded ${res.status}: ${reply.slice(0, 300)}`);
   }
 }
+
+/**
+ * Private API route (preferred once keys are set): no public form endpoint for bots to hit.
+ * Set AC_API_URL (e.g. https://blacklakecapital.api-us1.com), AC_API_KEY and AC_LIST_ID
+ * (the "A - Investors" list); AC_TAG_ID is optional. Field IDs are the same custom fields as FIELDS.
+ * Automations triggered by "subscribes to list" still run; the old form 2 notification emails do not.
+ */
+export function activeCampaignApiConfigured() {
+  return Boolean(process.env.AC_API_URL && process.env.AC_API_KEY && process.env.AC_LIST_ID);
+}
+
+async function ac(path: string, body: unknown) {
+  const res = await fetch(`${process.env.AC_API_URL!.replace(/\/$/, "")}/api/3/${path}`, {
+    method: "POST",
+    headers: { "Api-Token": process.env.AC_API_KEY!, "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(10_000),
+  });
+  if (!res.ok) throw new Error(`${path} responded ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  return res.json();
+}
+
+export async function submitActiveCampaignApi(inquiry: Inquiry): Promise<void> {
+  const [firstName, ...rest] = inquiry.name.split(/\s+/);
+  const fieldValues = Object.entries(FIELDS)
+    .map(([key, name]) => {
+      const value = key === "tech" || key === "region" ? yesNo(inquiry[key]) : key === "description" ? withFinancials(inquiry) : inquiry[key as keyof typeof FIELDS];
+      return { field: name.match(/\d+/)![0], value };
+    })
+    .filter((f) => f.value);
+  const { contact } = (await ac("contact/sync", { contact: { email: inquiry.email, firstName, lastName: rest.join(" "), phone: inquiry.phone, fieldValues } })) as { contact: { id: string } };
+  await ac("contactLists", { contactList: { list: process.env.AC_LIST_ID, contact: contact.id, status: 1 } });
+  if (process.env.AC_TAG_ID) await ac("contactTags", { contactTag: { contact: contact.id, tag: process.env.AC_TAG_ID } });
+}

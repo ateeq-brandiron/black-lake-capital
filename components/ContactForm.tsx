@@ -1,5 +1,6 @@
 "use client";
 
+import Script from "next/script";
 import { useActionState, useEffect, useRef } from "react";
 import { submitInquiry } from "@/app/actions";
 import type { InquiryState } from "@/lib/inquiry";
@@ -14,7 +15,7 @@ type Labels = {
 const input = "mt-1.5 block min-h-11 w-full rounded-md border border-[#9aa3ae] bg-white px-3 py-2 text-ink placeholder:text-[#6b6b6b] focus:border-blue";
 
 /** Founder inquiry form from the Investors page. Works without JS (server action). */
-export function ContactForm({ labels }: { labels: Labels }) {
+export function ContactForm({ labels, turnstileSiteKey = "" }: { labels: Labels; turnstileSiteKey?: string }) {
   const [state, action, pending] = useActionState<InquiryState, FormData>(submitInquiry, { status: "idle" });
   const startedAt = useRef<HTMLInputElement>(null);
   useEffect(() => {
@@ -102,6 +103,14 @@ export function ContactForm({ labels }: { labels: Labels }) {
         </label>
       </div>
       <input ref={startedAt} type="hidden" name="startedAt" defaultValue="" />
+
+      {/* Cloudflare Turnstile bot check (only when keys are configured); adds the cf-turnstile-response field */}
+      {turnstileSiteKey ? (
+        <>
+          <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js" strategy="afterInteractive" />
+          <div className="cf-turnstile mt-6" data-sitekey={turnstileSiteKey} data-theme="light" data-size="flexible" />
+        </>
+      ) : null}
 
       <button type="submit" disabled={pending} className="mt-7 inline-flex min-h-12 items-center rounded-2xl bg-navy px-6 py-3 font-medium text-white hover:bg-blue disabled:opacity-60">
         {pending ? "Sending…" : labels.submitLabel}
