@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import newsJson from "./content/news.json";
+import removedTrapp from "./content/removed-trapp-posts.json";
 
 // News from completed (exited) investments is no longer listed (Chad's review); old links go to /newspage/.
 const hiddenSources = new Set(newsJson.sources.filter((s) => !s.local).map((s) => s.id));
@@ -58,6 +59,8 @@ const nextConfig: NextConfig = {
       // The company feeds and posts of completed investments
       ...[...hiddenSources].map((id) => ({ source: `/newspage/${id}`, destination: "/newspage/", permanent: false })),
       ...hiddenPostRedirects,
+      // Trapp duplicates and posts without text (removed in review)
+      ...removedTrapp.redirects.map((r) => ({ source: `/${r.from}`, destination: r.to, permanent: true })),
     ];
   },
   turbopack: {

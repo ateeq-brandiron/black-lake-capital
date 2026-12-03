@@ -6,6 +6,8 @@ export type Company = {
   name: string;
   location: string;
   website?: string | null;
+  /** Link text when it should differ from the address (e.g. "Now part of Trace3"). */
+  websiteLabel?: string;
   description: string;
   status: string;
   logo: ImageRef;
@@ -41,7 +43,7 @@ export function PortfolioCard({ company, completedLabel, learnMoreLabel }: { com
       <p className="mt-4 text-black">{company.location}</p>
       {href ? (
         <a href={href} target="_blank" rel="noopener" className="text-navy hover:text-blue">
-          {company.website}
+          {company.websiteLabel ?? company.website}
         </a>
       ) : null}
       <p className="text-black">{company.description}</p>

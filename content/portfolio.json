@@ -44,8 +44,8 @@
     {
       "name": "Set Solutions",
       "location": "Houston, Texas",
-      "website": null,
-      "websiteNote": "setsolutions.com no longer works (company acquired by Trace3), so no link is shown.",
+      "website": "www.trace3.com",
+      "websiteNote": "setsolutions.com no longer works (company acquired by Trace3). Chad chose to link Trace3 (2 Dec 2026).",
       "description": "Full-service network security provider",
       "status": "completed",
       "logo": {
@@ -53,7 +53,8 @@
         "alt": "Set Solutions logo"
       },
       "ribbonInLogo": false,
-      "newsSource": null
+      "newsSource": null,
+      "websiteLabel": "Now part of Trace3"
     },
     {
       "name": "Innovatix Technology Partners",

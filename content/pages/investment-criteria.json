@@ -14,7 +14,7 @@
       "alt": ""
     }
   },
-  "intro": "We partner with founders who want to take some money off the table today, stay involved in the business, and participate in the value created next. Your company should not have to fit someone else’s investment formula, so we evaluate every opportunity deal by deal. Here is what we typically look for.",
+  "intro": "We partner with founders who want to take some money off the table today, stay involved in the business, and participate in value creation for the next exit event. That value is something we create together: your team and operating expertise, our capital and experience, and a structure built around your business. Your company should not have to fit someone else’s investment formula, so we evaluate every opportunity deal by deal.",
   "introConfirmed": true,
   "criteria": {
     "confirmed": true,
@@ -60,7 +60,7 @@
       },
       {
         "title": "What is the “second bite of the apple”?",
-        "body": "When founders partner with Black Lake, they sell a portion of their business while retaining meaningful ownership. That retained ownership creates the potential for a “second bite of the apple” when the business is sold again or completes a subsequent transaction. Over $65M has been distributed to founders in second-bite events, and across Black Lake’s last three subsequent transactions, founders received over {secondTransactionMultiple} more cash on average than in the initial sale."
+        "body": "When founders partner with Black Lake, they sell a portion of their business while retaining meaningful ownership. That retained ownership creates the potential for a “second bite of the apple” when the business is sold again or completes a subsequent transaction. Over $65M has been distributed to founders in second-bite events, with over {secondTransactionMultiple} more cash in the second transaction than the first."
       },
       {
         "title": "Will you bring in your own playbook?",
