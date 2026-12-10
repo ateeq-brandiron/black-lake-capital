@@ -48,7 +48,7 @@ export default function InvestmentsPage() {
             {stories.title}
           </h2>
           <div className="mt-14">
-            <StoryCards stories={stories.items} />
+            <StoryCards stories={stories.items} detailed />
           </div>
         </div>
       </section>

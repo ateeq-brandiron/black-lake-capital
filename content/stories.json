@@ -14,7 +14,15 @@
         "src": "/images/logos/strip-set-solutions.png",
         "alt": "Set Solutions logo"
       },
-      "href": "/black-lake-capital-announces-the-successful-exit-of-set-solutions/"
+      "href": "/black-lake-capital-announces-the-successful-exit-of-set-solutions/",
+      "challenge": "One customer accounted for over half of revenue, and growth depended on a short list of sales relationships.",
+      "valueCreated": [
+        "Built a repeatable enterprise sales process to replicate the success of its largest client",
+        "Hired a COO, CFO and full-time recruiter, and added more than two dozen sales professionals and cybersecurity engineers",
+        "Opened new offices in Austin and Dallas",
+        "Automated financial reporting and refinanced the credit facility to fund growth and return investors’ capital"
+      ],
+      "result": "Grew revenue more than tenfold organically before its sale to Trace3 in March 2023."
     },
     {
       "id": "spinnaker",
@@ -27,7 +35,15 @@
         "src": "/images/logos/strip-spinnaker.png",
         "alt": "SpinnakerSCA logo"
       },
-      "href": "/black-lake-announces-successful-exit-of-spinnakersca-investment/"
+      "href": "/black-lake-announces-successful-exit-of-spinnakersca-investment/",
+      "challenge": "SCApath had a concentrated customer base and limited management systems.",
+      "valueCreated": [
+        "Merged SCApath and Spinnaker SCS to reduce customer concentration and broaden capabilities",
+        "Added Accelogix to expand supply chain execution and omnichannel fulfillment",
+        "Replaced the loss of its two largest customers through stronger business development",
+        "Integrated reporting systems, KPIs and consultant-utilization tracking to increase profitability"
+      ],
+      "result": "Acquired by Publicis Sapient, part of Publicis Groupe, in March 2024."
     },
     {
       "id": "a5",
@@ -40,7 +56,16 @@
         "src": "/images/logos/strip-a5.png",
         "alt": "A5 Corporation logo"
       },
-      "href": "/black-lake-capital-announces-successful-exit-of-a5-through-acquisition-by-accordion/"
+      "href": "/black-lake-capital-announces-successful-exit-of-a5-through-acquisition-by-accordion/",
+      "challenge": "A5 was 100% dependent on Oracle projects, with more than half of revenue from two customers.",
+      "valueCreated": [
+        "Added Salesforce, Apttus and Anaplan practices alongside Oracle",
+        "Completed add-on acquisitions of Ramsey Solutions, Cloudware Connections and SnapBI in the Salesforce ecosystem",
+        "Became Salesforce’s fastest partner to Gold status, and arranged an investment from Salesforce Ventures",
+        "Hired a new CEO and built out sales and financial reporting to run operations on four continents"
+      ],
+      "result": "Over 80% of revenue now comes from the fast-growing Salesforce ecosystem, with profitability more than doubled. A5 was acquired by Accordion."
     }
-  ]
+  ],
+  "caseNote": "Value-creation write-ups restored at Chad's request (Dec 2026) from the May 2024 BLC case studies (Drive: '05_06 BLC Client Meeting Agenda - Client Feedback and Case Studies') and the 2025 sales deck v7.2 'Proven Success Stories'. Where they differ (Set Solutions hires and refinancings; A5 add-on count) the more conservative wording is used. Shown on Investments only."
 }
