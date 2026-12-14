@@ -3,7 +3,7 @@ import { CtaButton } from "@/components/CtaButton";
 import { Divider } from "@/components/Divider";
 import { PageHero } from "@/components/PageHero";
 import { PortfolioCard } from "@/components/PortfolioCard";
-import { StoryCards } from "@/components/StoryCards";
+import { StoryCarousel } from "@/components/StoryCarousel";
 import content from "@/content/pages/investing.json";
 import { fillStats, getStories, portfolio } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
@@ -48,7 +48,7 @@ export default function InvestmentsPage() {
             {stories.title}
           </h2>
           <div className="mt-14">
-            <StoryCards stories={stories.items} detailed />
+            <StoryCarousel stories={stories.items} detailed />
           </div>
         </div>
       </section>
