@@ -15,14 +15,24 @@
         "alt": "Set Solutions logo"
       },
       "href": "/black-lake-capital-announces-the-successful-exit-of-set-solutions/",
-      "challenge": "One customer accounted for over half of revenue, and growth depended on a short list of sales relationships.",
-      "valueCreated": [
-        "Built a repeatable enterprise sales process to replicate the success of its largest client",
-        "Hired a COO, CFO and full-time recruiter, and added more than two dozen sales professionals and cybersecurity engineers",
-        "Opened new offices in Austin and Dallas",
-        "Automated financial reporting and refinanced the credit facility to fund growth and return investors’ capital"
+      "description": [
+        "Headquartered in Houston, TX",
+        "Full-service provider of network security, secure remote access, and bandwidth management solutions",
+        "Investment completed in April 2014"
       ],
-      "result": "Grew revenue more than tenfold organically before its sale to Trace3 in March 2023."
+      "actions": [
+        "Opened new offices in Austin and Dallas",
+        "Hired a new COO and CFO, along with over fifty salespeople and engineers",
+        "Introduced managed services and engineer staffing business lines. Services increased from 1% to more than 25% of gross profit",
+        "Added multiple new client logos to bring top customer concentration from over 50% to less than 10%",
+        "Completed two amendments of Set’s credit facility to provide a profitable return of all equity investors’ capital and additional liquidity for growth",
+        "No personnel eliminated as part of the acquisition"
+      ],
+      "exit": [
+        "Acquired by Trace3, a larger technology value-added reseller and a portfolio company of American Securities, in March 2023",
+        "Seven members of management received in excess of $250K at closing. Four received more than $600K",
+        "No personnel eliminated as part of sale transaction"
+      ]
     },
     {
       "id": "spinnaker",
@@ -36,14 +46,25 @@
         "alt": "SpinnakerSCA logo"
       },
       "href": "/black-lake-announces-successful-exit-of-spinnakersca-investment/",
-      "challenge": "SCApath had a concentrated customer base and limited management systems.",
-      "valueCreated": [
-        "Merged SCApath and Spinnaker SCS to reduce customer concentration and broaden capabilities",
-        "Added Accelogix to expand supply chain execution and omnichannel fulfillment",
-        "Replaced the loss of its two largest customers through stronger business development",
-        "Integrated reporting systems, KPIs and consultant-utilization tracking to increase profitability"
+      "description": [
+        "Headquartered in Boulder, CO",
+        "Provides a complete suite of supply chain consulting services, from supply chain strategy and planning to execution and fulfillment",
+        "Investment completed in March 2021"
       ],
-      "result": "Acquired by Publicis Sapient, part of Publicis Groupe, in March 2024."
+      "actions": [
+        "Formed the Company through the merger of the supply chain consulting organizations of SCApath LLC and Spinnaker SCS",
+        "Completed additional acquisition of Accelogix to further Supply Chain Execution and Omnichannel Fulfillment capabilities",
+        "Oversaw the integration of reporting systems and key performance indicators to manage rapid growth",
+        "Hired COO, CFO, and CRO",
+        "Replaced the loss of top two customers, which represented more than 25% of gross profit, during the first twelve months of investment",
+        "No personnel eliminated as part of transactions"
+      ],
+      "exit": [
+        "Acquired by Publicis Sapient, the business services arm of the Publicis Groupe, a French public company with more than $3B in annual revenue, in March 2024",
+        "Management and founder distribution of $47.0M, compared to a distribution on the initial sale of $6.7M",
+        "Six members of management received in excess of $1.0M at the closing. 15 received more than $200K",
+        "No personnel eliminated as part of sale transaction"
+      ]
     },
     {
       "id": "a5",
@@ -57,15 +78,73 @@
         "alt": "A5 Corporation logo"
       },
       "href": "/black-lake-capital-announces-successful-exit-of-a5-through-acquisition-by-accordion/",
-      "challenge": "A5 was 100% dependent on Oracle projects, with more than half of revenue from two customers.",
-      "valueCreated": [
-        "Added Salesforce, Apttus and Anaplan practices alongside Oracle",
-        "Completed add-on acquisitions of Ramsey Solutions, Cloudware Connections and SnapBI in the Salesforce ecosystem",
-        "Became Salesforce’s fastest partner to Gold status, and arranged an investment from Salesforce Ventures",
-        "Hired a new CEO and built out sales and financial reporting to run operations on four continents"
+      "description": [
+        "Headquartered in Pleasanton, CA",
+        "Global consulting firm helping organizations leverage industry leading technologies to increase scalability, promote cross-functional collaboration, enhance customer experience, and gain competitive advantage",
+        "Investment completed in December 2016"
       ],
-      "result": "Over 80% of revenue now comes from the fast-growing Salesforce ecosystem, with profitability more than doubled. A5 was acquired by Accordion."
+      "actions": [
+        "Built new Apttus, Anaplan, and Salesforce practices enhancing an Oracle-only software offering prior to investment",
+        "Completed four add-on acquisitions in the Salesforce ecosystem",
+        "Secured investment from Salesforce Ventures providing greater access to SFDC account executives",
+        "Enhanced financial reporting systems and personnel to manage operations on four continents"
+      ],
+      "exit": [
+        "Sold to Accordion, which supports the office of the CFO in private equity portfolio company value creation, in April 2026"
+      ]
+    },
+    {
+      "id": "trapp",
+      "company": "Trapp Technology",
+      "sector": "Cloud, voice and security · Phoenix, Arizona",
+      "outcome": "Active investment",
+      "onHome": false,
+      "summary": "",
+      "testimonial": "trapp",
+      "logo": {
+        "src": "/images/logos/strip-trapp.png",
+        "alt": "Trapp Technology logo"
+      },
+      "href": "/newspage/trapp/",
+      "readMore": "Trapp news",
+      "description": [
+        "Headquartered in Phoenix, AZ",
+        "Provider of solutions to cloud, voice, security, and IT challenges",
+        "Investment completed in August 2019"
+      ],
+      "actions": [
+        "Developed the Armor Point cybersecurity software solution from less than 1% of revenue to 64% of revenue in the most recent quarter",
+        "Transitioned from a direct selling model to partner-based selling through a network of MSPs white-labeling and reselling the product",
+        "Offset attrition of the accounting software hosting business",
+        "Paid off the term loan balance of $4.3M through cash generation"
+      ]
+    },
+    {
+      "id": "innovatix",
+      "company": "Innovatix Technology Partners",
+      "sector": "Custom software · Bedminster, New Jersey",
+      "outcome": "Active investment",
+      "onHome": false,
+      "summary": "",
+      "logo": {
+        "src": "/images/logos/portfolio-innovatix.jpg",
+        "alt": "Innovatix Technology Partners logo"
+      },
+      "href": "/newspage/innovatix/",
+      "readMore": "Innovatix news",
+      "description": [
+        "Headquartered in Bedminster, NJ",
+        "Provider of custom software solutions to enterprise customers",
+        "Investment completed in December 2022"
+      ],
+      "actions": [
+        "Reduced customer concentration with AT&T from 36% to 26%",
+        "Cleaned up legal framework and cash controls at Pakistani affiliate",
+        "Updated company name and marketing materials",
+        "Hired Head of Sales and Controller",
+        "Generated $7M of cash through three years of operation"
+      ]
     }
   ],
-  "caseNote": "Value-creation write-ups restored at Chad's request (Dec 2026) from the May 2024 BLC case studies (Drive: '05_06 BLC Client Meeting Agenda - Client Feedback and Case Studies') and the 2025 sales deck v7.2 'Proven Success Stories'. Where they differ (Set Solutions hires and refinancings; A5 add-on count) the more conservative wording is used. Shown on Investments only."
+  "caseNote": "Investments page write-ups are Chad's own text from 'Investment review 12.11.26' (Google Doc 1HN3j_hFXvHHZCqo8ZVACwTFjFgCkO05o-6EQHGaUcE0), typos corrected. Returns hidden per Chad: MOIC lines and the Trapp/Innovatix 'Current valuation' sections are left out. OMCO SUMO waits for Aaron. Home shows only the three exits (onHome false for active companies)."
 }

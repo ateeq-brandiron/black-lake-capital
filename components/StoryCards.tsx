@@ -12,11 +12,29 @@ export type Story = {
   logo: ImageRef;
   href: string;
   quote?: Testimonial;
-  /** Value-creation write-up (Investments page only). */
-  challenge?: string;
-  valueCreated?: string[];
-  result?: string;
+  /** Value-creation write-up (Investments page only), in Chad's words. */
+  description?: string[];
+  actions?: string[];
+  exit?: string[];
+  readMore?: string;
+  onHome?: boolean;
 };
+
+function Bullets({ title, items, strong = false }: { title: string; items: string[]; strong?: boolean }) {
+  return (
+    <div>
+      <p className="text-xs font-bold tracking-wider text-blue uppercase">{title}</p>
+      <ul className="mt-2 space-y-1.5">
+        {items.map((v) => (
+          <li key={v} className={`flex gap-2 ${strong ? "font-semibold text-ink" : ""}`}>
+            <span aria-hidden="true" className="mt-[0.55em] size-1.5 shrink-0 rounded-full bg-blue" />
+            <span>{v}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 /** Exit stories as cards: outcome, what happened, and the founder's own words. */
 export function StoryCards({ stories, readMore = "Read the story", detailed = false }: { stories: Story[]; readMore?: string; detailed?: boolean }) {
@@ -31,31 +49,11 @@ export function StoryCards({ stories, readMore = "Read the story", detailed = fa
             <p className="inline-flex w-fit items-center rounded-full bg-navy px-3 py-1 text-xs font-bold tracking-wider text-white uppercase">{s.outcome}</p>
             <h3 className="mt-4 text-2xl leading-tight font-bold break-words text-ink">{s.company}</h3>
             <p className="mt-1 text-sm text-muted">{s.sector}</p>
-            {detailed && s.valueCreated?.length ? (
+            {detailed && s.actions?.length ? (
               <div className="mt-5 space-y-4 text-[0.9375rem] leading-relaxed">
-                {s.challenge ? (
-                  <div>
-                    <p className="text-xs font-bold tracking-wider text-blue uppercase">The starting point</p>
-                    <p className="mt-1">{s.challenge}</p>
-                  </div>
-                ) : null}
-                <div>
-                  <p className="text-xs font-bold tracking-wider text-blue uppercase">How Black Lake created value</p>
-                  <ul className="mt-2 space-y-1.5">
-                    {s.valueCreated.map((v) => (
-                      <li key={v} className="flex gap-2">
-                        <span aria-hidden="true" className="mt-[0.55em] size-1.5 shrink-0 rounded-full bg-blue" />
-                        <span>{v}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                {s.result ? (
-                  <div>
-                    <p className="text-xs font-bold tracking-wider text-blue uppercase">The result</p>
-                    <p className="mt-1 font-semibold text-ink">{s.result}</p>
-                  </div>
-                ) : null}
+                {s.description?.length ? <Bullets title="Description" items={s.description} /> : null}
+                <Bullets title="Actions taken by Black Lake" items={s.actions} />
+                {s.exit?.length ? <Bullets title="Exit transaction" items={s.exit} strong /> : null}
               </div>
             ) : (
               <p className="mt-4">{s.summary}</p>
@@ -69,7 +67,7 @@ export function StoryCards({ stories, readMore = "Read the story", detailed = fa
               </blockquote>
             ) : null}
             <Link href={s.href} className="mt-auto inline-flex min-h-11 items-center gap-2 pt-6 font-semibold text-navy hover:text-blue">
-              {readMore}
+              {s.readMore ?? readMore}
               <span className="sr-only">: {s.company}</span>
               <ArrowRightIcon className="size-5" />
             </Link>

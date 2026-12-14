@@ -128,7 +128,7 @@ export default function HomePage() {
             {stories.title}
           </h2>
           <div className="mt-14">
-            <StoryCards stories={stories.items} />
+            <StoryCards stories={stories.items.filter((s) => s.onHome !== false)} />
           </div>
           <div className="mt-12 flex justify-center">
             <Link href={home.stories.href} className="inline-flex min-h-11 items-center gap-2 text-lg font-semibold text-navy hover:text-blue">
